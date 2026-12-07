@@ -39,8 +39,6 @@ O instante de cada detecção é calculado como `deslocamento_temporal + quadro/
 1. Início/fim do tracklet são aproximações de entrada/saída do campo de visão; ainda não há ROIs configuráveis.
 2. Associação gulosa um-para-um, não otimização global.
 3. A rota física não é modelada geometricamente; usa apenas direção e janela temporal.
-4. Não calcula IDF1/MOTA sem anotações de ground truth.
+4. Nenhuma métrica é calculada.
 5. Similaridade visual não comprova identidade.
 6. Fragmentação do ByteTrack pode dividir uma pessoa em múltiplos tracklets.
-
-Comece com vídeos curtos, revise os CSVs e os vídeos anotados e só então aumente a duração. Não use o resultado como identificação biométrica ou evidência conclusiva de identidade.
